@@ -1,0 +1,6 @@
+snow_conn = 'snowflake_conn'
+database = 'AIRLINE_DWH'
+schema_stg = 'STG'
+schema_core = 'CORE'
+schema_dm = 'DM'
+stage = 'AIRLINE_STAGE'
